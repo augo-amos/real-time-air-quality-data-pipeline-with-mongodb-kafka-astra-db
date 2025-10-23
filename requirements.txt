@@ -1,0 +1,5 @@
+requests
+pymongo
+kafka-python
+cassandra-driver
+python-dotenv

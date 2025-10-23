@@ -1,0 +1,731 @@
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+ModuleNotFoundError: No module named 'pymongo'
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+ModuleNotFoundError: No module named 'pymongo'
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+ModuleNotFoundError: No module named 'pymongo'
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+ModuleNotFoundError: No module named 'pymongo'
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+ModuleNotFoundError: No module named 'pymongo'
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+ModuleNotFoundError: No module named 'pymongo'
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+ModuleNotFoundError: No module named 'pymongo'
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+ModuleNotFoundError: No module named 'pymongo'
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+ModuleNotFoundError: No module named 'pymongo'
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+ModuleNotFoundError: No module named 'pymongo'
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+ModuleNotFoundError: No module named 'pymongo'
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+ModuleNotFoundError: No module named '_cffi_backend'
+thread '<unnamed>' panicked at /usr/share/cargo/registry/pyo3-0.20.2/src/err/mod.rs:788:5:
+Python API call failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/dev_user/air_quality_pipeline/fetch_air_quality.py", line 2, in <module>
+    from pymongo import MongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/__init__.py", line 91, in <module>
+    from pymongo.asynchronous.mongo_client import AsyncMongoClient
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/mongo_client.py", line 65, in <module>
+    from pymongo.asynchronous import client_session, database, uri_parser
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/asynchronous/uri_parser.py", line 25, in <module>
+    from pymongo.uri_parser_shared import (
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/uri_parser_shared.py", line 38, in <module>
+    from pymongo.client_options import _parse_ssl_options
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/client_options.py", line 36, in <module>
+    from pymongo.ssl_support import get_ssl_context
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/ssl_support.py", line 28, in <module>
+    import pymongo.pyopenssl_context as _pyssl
+  File "/home/dev_user/.local/lib/python3.11/site-packages/pymongo/pyopenssl_context.py", line 30, in <module>
+    import cryptography.x509 as x509
+  File "/usr/lib/python3/dist-packages/cryptography/x509/__init__.py", line 7, in <module>
+    from cryptography.x509 import certificate_transparency
+  File "/usr/lib/python3/dist-packages/cryptography/x509/certificate_transparency.py", line 11, in <module>
+    from cryptography.hazmat.bindings._rust import x509 as rust_x509
+pyo3_runtime.PanicException: Python API call failed
+/usr/bin/python3: can't open file '/home/dev_user/air_quality_pipeline/fetch_air_quality.py': [Errno 2] No such file or directory
+/usr/bin/python3: can't open file '/home/dev_user/air_quality_pipeline/fetch_air_quality.py': [Errno 2] No such file or directory
+/usr/bin/python3: can't open file '/home/dev_user/air_quality_pipeline/fetch_air_quality.py': [Errno 2] No such file or directory
+/usr/bin/python3: can't open file '/home/dev_user/air_quality_pipeline/fetch_air_quality.py': [Errno 2] No such file or directory
+/usr/bin/python3: can't open file '/home/dev_user/air_quality_pipeline/fetch_air_quality.py': [Errno 2] No such file or directory
+/usr/bin/python3: can't open file '/home/dev_user/air_quality_pipeline/fetch_air_quality.py': [Errno 2] No such file or directory
+/usr/bin/python3: can't open file '/home/dev_user/air_quality_pipeline/fetch_air_quality.py': [Errno 2] No such file or directory
+/usr/bin/python3: can't open file '/home/dev_user/air_quality_pipeline/fetch_air_quality.py': [Errno 2] No such file or directory
+/usr/bin/python3: can't open file '/home/dev_user/air_quality_pipeline/fetch_air_quality.py': [Errno 2] No such file or directory
+/usr/bin/python3: can't open file '/home/dev_user/air_quality_pipeline/fetch_air_quality.py': [Errno 2] No such file or directory
+/usr/bin/python3: can't open file '/home/dev_user/air_quality_pipeline/fetch_air_quality.py': [Errno 2] No such file or directory
